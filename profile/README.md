@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CityGo-Tech/citygo-docs/main/assets/logo.png" width="180" alt="CityGo.Tech logo"/>
+  <img src="https://raw.githubusercontent.com/CityGo-Tech/citygo-docs/main/assets/logo-citygotech.png" width="180" alt="CityGo.Tech logo"/>
 </p>
 
 <h1 align="center">CityGo.Tech — AI Urban Intelligence Platform</h1>
