@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CityGo-Tech/citygo-docs/main/assets/hero-v4.png" alt="CityGo.Tech Hero" />
+  <img src="https://raw.githubusercontent.com/CityGo-Tech/.github/main/assets/hero-v4.png" alt="CityGo.Tech Hero" />
 </p>
 
 ---
