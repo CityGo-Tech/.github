@@ -1,0 +1,6 @@
+{
+  "name": "CityGo Node / pnpm CI",
+  "description": "Install a pnpm workspace and run its complete check suite.",
+  "iconName": "octicon check-circle",
+  "categories": ["TypeScript", "JavaScript"]
+}

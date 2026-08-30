@@ -1,0 +1,38 @@
+name: Ошибка
+description: Сообщить о воспроизводимом дефекте
+title: "bug: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: Не прикладывайте секреты, документы и реальные персональные данные.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Что произошло?
+      description: Кратко опишите фактическое и ожидаемое поведение.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения
+      placeholder: "1. Открыть…\n2. Нажать…\n3. Увидеть…"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия или commit
+  - type: textarea
+    id: environment
+    attributes:
+      label: Окружение
+      description: ОС, браузер/устройство и релевантная конфигурация без секретов.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Безопасность данных
+      options:
+        - label: Я удалил(а) секреты и реальные персональные данные.
+          required: true
