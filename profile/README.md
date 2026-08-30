@@ -1,132 +1,51 @@
-<h1 align="center">CityGo.Tech — AI Urban Intelligence Platform</h1>
+<h1 align="center">CityGo.Tech</h1>
 
 <p align="center">
-  <i>Технологическое ядро экосистемы CityGo: AI-агенты, генерация персональных рекомендаций, n8n-пайплайны, инфраструктура данных и интеграции GigaChat.</i>
+  <strong>Персональный цифровой маршрут переезда и адаптации в новом городе.</strong>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CityGo-Tech/.github/main/assets/hero-v4.png" alt="CityGo.Tech Hero" />
+  <img src="https://raw.githubusercontent.com/CityGo-Tech/.github/main/assets/hero-v4.png" alt="CityGo.Tech" />
 </p>
 
----
+CityGo объединяет анкету, персональный план, карту квестов и специализированных
+AI-помощников. Пользователь проходит путь от подготовки к переезду до жилья,
+работы, документов и адаптации без разрозненных таблиц и чатов.
 
-<p align="center">
-  <b>
-    <a href="#-миссия">Миссия</a> •
-    <a href="#-структура-организации">Структура</a> •
-    <a href="#-команды-и-ответственность">Команды</a> •
-    <a href="#-репозитории">Репозитории</a> •
-    <a href="#-технологический-стек">Технологии</a> •
-    <a href="#-документация">Документация</a> •
-    <a href="#-контакты">Контакты</a>
-  </b>
-</p>
+## Разработка
 
----
+Основная разработка ведётся в приватном монорепозитории
+[`citygo-platform`](https://github.com/CityGo-Tech/citygo-platform):
 
-# 🎯 Миссия
+- `apps/web` — пользовательский web-интерфейс;
+- `apps/mobile` — мобильное приложение;
+- `apps/api` — API и бизнес-логика;
+- `packages/*` — доменная модель, данные, агенты и дизайн-система;
+- `docs/*` — архитектура, ADR, безопасность и runbooks.
 
-CityGo.Tech создаёт **Urban Intelligence Grid** — интеллектуальную инфраструктуру, которая превращает хаос городской жизни (поиск района, жилья, работы, документов, адаптации) в чёткий персональный план.
+Отдельные репозитории выделяются только при появлении независимого жизненного
+цикла, команды или модели доступа. Текущая политика описана в
+[`REPO-POLICY.md`](https://github.com/CityGo-Tech/.github/blob/main/REPO-POLICY.md).
 
-Мы строим:
+## Принципы
 
-- AI-агентов, которые понимают цели и контекст пользователя  
-- LLM-пайплайны на базе **GigaChat**  
-- платформу данных для городских сервисов  
-- единую технологическую основу продуктов CityGo  
+- приватность и минимизация персональных данных по умолчанию;
+- изменения через Pull Request и автоматические проверки;
+- версионируемые контракты между web, mobile, API и AI-агентами;
+- проверяемые источники и передача человеку для чувствительных рекомендаций;
+- один продуктовый monorepo до появления доказанной необходимости разделения.
 
----
+## Технологии
 
-# 🏗 Структура организации
+TypeScript, Next.js, React Native / Expo, Fastify, PostgreSQL, pnpm,
+Turborepo, GitHub Actions и сменные LLM-провайдеры через единый слой адаптеров.
 
-CityGo.Tech использует **матричную модель**, где каждая команда отвечает за свой функциональный домен + связанные репозитории.
+## Участие и поддержка
 
-Это обеспечивает:
+- [Правила участия](https://github.com/CityGo-Tech/.github/blob/main/CONTRIBUTING.md)
+- [Политика безопасности](https://github.com/CityGo-Tech/.github/blob/main/SECURITY.md)
+- [Поддержка](https://github.com/CityGo-Tech/.github/blob/main/SUPPORT.md)
+- [Управление проектом](https://github.com/CityGo-Tech/.github/blob/main/GOVERNANCE.md)
 
-- независимость команд  
-- предсказуемые зоны ответственности  
-- прозрачную работу через Pull Request + Code Review  
-- чёткую политику доступа (см. `REPO-POLICY.md`)  
-
----
-
-# 👥 Команды и ответственность
-
-| Команда | Зона ответственности |
-|--------|-----------------------|
-| ⭐ **core-team** | Архитектура продукта, стратегия, управление доступами, инфраструктура организации |
-| 🧠 **dev-ai** | LLM-пайплайны, интеграции GigaChat, RAG, модели данных |
-| 🔧 **dev-backend** | API, базы данных, бекенд-логика, n8n-сценарии, DevOps |
-| 🌐 **dev-frontend** | Интерфейсы, сайт, дизайн-система, прототипы |
-| 🎨 **design** | Фирменный стиль, UI/UX, иллюстрации, бренд-гайд |
-| 📊 **analytics** | Продуктовые метрики, аналитика поведения, гипотезы |
-| 🛠 **ops-support** | Поддержка пользователей, документация, тестирование |
-| 🤝 **contractors** | Ограниченные таски в отдельных репозиториях (read-only) |
-
----
-
-# 📦 Репозитории
-
-## Основные
-- **citygo-backend** — API, базы данных, логика, интеграции
-- **citygo-frontend** — сайт, UI, взаимодействие с пользователями
-- **citygo-ai** — LLM-интеграции, GigaChat, пайплайны, RAG
-- **citygo-prototype** — быстрые эксперименты, MVP, тестовые модули
-- **citygo-data** — схемы данных, валидаторы, тест-кейсы
-- **citygo-design-system** — UI-kit, иконки, цвета, иллюстрации
-- **citygo-ops-support** — документация, инструкции, процессы
-- **citygo-public-docs** — публичные политики, API-описания
-- **citygo-docs** — внутренняя документация и ADR
-
----
-
-# 🧬 Технологический стек
-
-### LLM и AI
-- **GigaChat** → персонализация, генерация, контекстная логика
-- **RAG-пайплайны** → рекомендации, ответы, анализ данных  
-- **n8n** → автоматизация и оркестрация рабочих процессов  
-
-### Backend
-- **Node.js / TypeScript**
-- **Python (LLM workflows, data preprocessing)**
-- **PostgreSQL / ClickHouse**
-- Интеграции с API городских сервисов  
-
-### Frontend
-- **Next.js / React**
-- **Tailwind / Styled Components**
-- Компоненты дизайн-системы CityGo  
-
-### DevOps
-- Docker  
-- GitHub Actions  
-- Terraform  
-- Мониторинг и логирование  
-
----
-
-# 📘 Документация
-
-Основные документы находятся в репозитории **citygo-docs**:
-
-- `ARCHITECTURE.md` — архитектура продукта  
-- `TEAM-STRUCTURE.md` — матрица команд  
-- `REPO-POLICY.md` — правила доступа  
-- `SECURITY.md` — политика безопасности  
-- `ONBOARDING.md` — onboarding для новых участников  
-- `CONTRIBUTING.md` — правила участия в разработке  
-
----
-
-# 📬 Контакты
-
-- 🌐 Web: https://citygo.tech  
-- 📩 Email: surikovda@yandex.ru  
-- 📱 Telegram: https://t.me/SurikovDA  
-- 👥 Команда: https://github.com/CityGo-Tech/people  
-
----
-<p align="center">
-  <i>CityGo.Tech — технологическая основа персонализированного и бесстрессового переезда.</i>
-</p>
+Сайт: [citygo.tech](https://citygo.tech) · Команда:
+[github.com/CityGo-Tech/people](https://github.com/CityGo-Tech/people)

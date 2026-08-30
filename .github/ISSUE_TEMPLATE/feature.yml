@@ -1,0 +1,27 @@
+name: Предложение
+description: Предложить улучшение продукта или платформы
+title: "feat: "
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Проблема пользователя
+      description: Какую проверяемую проблему нужно решить?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Ожидаемый результат
+      description: Что пользователь сможет сделать после изменения?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Альтернативы и ограничения
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Критерии готовности или метрика
